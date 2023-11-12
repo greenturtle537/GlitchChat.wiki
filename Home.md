@@ -9,10 +9,15 @@ Here at Glitch Technologies LLC, we believe that it takes too long to test direc
 **NAVIGATION**
 
 Server:
+
 > [Rooms](https://github.com/greenturtle537/GlitchChat/wiki/Rooms)
-> API:
+
+> Server API:
+
 > > [GET /message](https://github.com/greenturtle537/GlitchChat/wiki/GET-message)
 
 TUI:
+
 > TUI Commands:
+
 > > [/help](https://github.com/greenturtle537/GlitchChat/wiki/help)
