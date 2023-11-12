@@ -8,4 +8,6 @@ Command format: Commands must be formatted in a consistent manner, as per the ex
 
 The accepted form is as follows
 
-`/shortcommand[optional] /fullcommand <parameters> <asmanyparametersasyouwantthisway> ~ **ABAP[As brief as possible]** description`
+`/shortcommand[optional] /fullcommand <parameters> <extraparameters> ~ ABAPD*`
+
+***ABAPD stands for As Brief As Possible Description**
