@@ -9,6 +9,7 @@ The second part is a series of rules for Ben to follow when adding the official 
 Server:
 > API:
 > > [GET /message](https://github.com/greenturtle537/GlitchChat/wiki/GET-message)
+
 TUI:
 > TUI Commands:
 > > [/help](https://github.com/greenturtle537/GlitchChat/wiki/help)
