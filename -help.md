@@ -2,6 +2,10 @@
 
 **Any merges containing non-compliant help formatting will be rejected. **
 
-1. Command format: Commands must be formatted in a consistent manner, as per the example
+Command format: Commands must be formatted in a consistent manner, as per the example
 
 `/j, /join <room> ~ Join a room`
+
+The accepted form is as follows
+
+`/shortcommand[optional] /fullcommand <parameters> <asmanyparametersasyouwantthisway> ~ **ABAP[As brief as possible]** description`
