@@ -4,7 +4,9 @@ This first part of this wiki was created to explain how the server-side API _sho
 
 The second part is a series of rules for Ben to follow when adding the official TUI and preferred standards for other independent interface projects. _Note: I, the developer, will not be following these rules when I make add-on clients_
 
-*****NAVBAR*****
+***
+**NAVBAR**
+***
 
 
 Server:
