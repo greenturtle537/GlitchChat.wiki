@@ -13,6 +13,6 @@ It was then brought to my attention that this would make the work of my front-en
 
 `GET /message?username=username&message=message&flag=0`
 
-Flag is an optional flag, assumed to be 0. When writing the message, flag will be added in as a 8-bit integer value stored in base16. It will do nothing and be assumed 0 and not written if not specified. This will allow for message extensions to be processed by clients, or other fancy features text stylizing. This is the best compromise between both worlds of developers, so I'll make a proper page for this in the client section when this feature joins production.
+Flag is an optional flag, assumed to be 0. When writing the message, flag will be added in as a integer value. It will do nothing and be assumed 0 and not written if not specified. This will allow for message extensions to be processed by clients, or other fancy features text stylizing. This is the best compromise between both worlds of developers, so I'll make a proper page for this in the client section when this feature joins production.
 
 The flag parameter is still expected to be encoded in the normal url compliant base64 standard.
