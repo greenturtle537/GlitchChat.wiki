@@ -5,7 +5,7 @@ The structure is as follows:
 
 I do realize that messages can be pretty easily spoofed this way, but I don't really feel inclined to fix it. Maybe you will? 
 
-If the upload "passed", the server will send `{"result": 1}`. If the server was unable to find a user or valid active room, it will send back {"result": 0} and will discard the message immediately. Please note that it is intended not to respond back with the message that it was sent. This behavior will be handled by the next `GET /keepalive` call instead to ensure that the message both uploaded and wrote correctly. 
+If the upload "passed", the server will send `{"result": 1}`. If the server was unable to find a user or valid active room, it will send back `{"result": 0}` and will discard the message immediately. Please note that it is intended not to respond back with the message that it was sent. This behavior will be handled by the next `GET /keepalive` call instead to ensure that the message both uploaded and wrote correctly. 
 
 ***
 **IN PRODUCTION - NOT CURRENTLY AVAILABLE FOR USE**
