@@ -1,0 +1,10 @@
+In GlitchChat, rooms are json lists on the server that contain messages sent by the user. They are defined by a set of attributes assigned to them at the `GET /makeroom` call. They are as follows
+
+1. Lifetime: A number that represents how many seconds a room should remain open without activity. `False` can be passed instead to specify that a room should never close. Currently, all rooms default to `False`. This feature has a rudimentary implementation, but still untested.
+2. Filter: A whitelist of usernames that are allowed to connect to a room. `False` can be passed instead to specify that all users are permitted to interface with the room. Currently, all rooms default to `False` with **no** implementation at this time.
+3. Length: A positive integer that specifies how many messages should be kept in the list. Currently, all rooms default to `50`, but have not actually been implemented to enforce this policy at this time.
+4. Owner: The username that has the highest privilege in this room. Currently defaults to `False` with no implementation. Further discussion must be held to determine how it should be assigned, and how privileges should even work before it can be added.
+5. Editable: A boolean that determines if this room settings can be changed after creation. Currently defaults to `True` with no implementation.
+6. MOTD: A string that represents a Message of the Day for a specific room. This feature can optionally be set during the `GET /makeroom` call, and otherwise defaults to `This is a room`. It has been implemented to return to the client when a `GET /rooms` call is made, but no other purpose exists at this time.
+7. Refresh: A boolean to determine whether or not to pass a list of old messages back to the client when they join a room. Currently defaults to `True` with no implementation. I once tried to make this feature work, but then it accidentally broke everything.
+8. Refresh Length: An integer to determine how many old messages(from the newest backwards) to send back to client when they join a room. Currently defaults to `10` with no implementation.
